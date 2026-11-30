@@ -4,7 +4,9 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 
 mkdir -p ~/.jenv/versions
 
-brew bundle
+brew bundle --file ~/.zsh/Brewfile
 
-echo "pinentry-program $(which pinentry-mac)" >> ~/.gnupg/gpg-agent.conf
+mkdir -p ~/.gnupg
+chmod 700 ~/.gnupg
+echo "pinentry-program $(brew --prefix)/bin/pinentry-mac" >> ~/.gnupg/gpg-agent.conf
 killall gpg-agent
