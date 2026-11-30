@@ -1,0 +1,8 @@
+[main]
+# Warn before running destructive queries (DROP, DELETE, TRUNCATE, ...)
+destructive_warning = True
+
+# Initial commands to execute when connecting to any database.
+# Enforces session-level read-only: all writes fail with ERROR 1792.
+[init-commands]
+read_only = "SET SESSION TRANSACTION READ ONLY"

@@ -19,6 +19,7 @@ ln -s ~/.zsh/.zshenv ~/.zshenv
 ln -s ~/.zsh/.hushlogin ~/.hushlogin
 ln -s ~/.zsh/.huskyrc ~/.huskyrc
 ln -s ~/.zsh/.bat.conf ~/.bat.conf
+ln -s ~/.zsh/.myclirc ~/.myclirc
 ln -s ~/.zsh/.global_gitignore ~/.gitignore
 git config --global core.excludesfile "~/.gitignore"
 mkdir -p ~/.config/ghostty
@@ -34,4 +35,12 @@ ln -s ~/.zsh/DefaultKeyBinding.dict ~/Library/KeyBindings/DefaultKeyBinding.dict
 
 # Misc
 defaults write com.jetbrains.intellij ApplePressAndHoldEnabled -bool false
+defaults write com.apple.dock tilesize -int 54
+defaults write com.apple.dock show-recents -bool false
+defaults write com.apple.dock mineffect -string scale
+defaults write com.apple.finder FXPreferredViewStyle -string Nlsv
+defaults write NSGlobalDomain com.apple.keyboard.fnState -bool true
+defaults write NSGlobalDomain NSAutomaticDashSubstitutionEnabled -bool false
+defaults write NSGlobalDomain NSAutomaticQuoteSubstitutionEnabled -bool false
+
 git config --global pull.ff only
