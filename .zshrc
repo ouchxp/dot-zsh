@@ -41,6 +41,7 @@ zinit is-snippet for ~/.zsh/script/alias.zsh
 zinit wait lucid is-snippet for ~/.zsh/script/notifier.zsh
 zinit wait lucid is-snippet for ~/.zsh/script/decode.zsh
 zinit wait lucid is-snippet for ~/.zsh/script/wait-rollout.zsh
+zinit wait lucid is-snippet for ~/.zsh/script/pritunl-vpn.zsh
 # zinit is-snippet for ~/.zsh/themes/myfishymod.zsh-theme
 
 # Misc
