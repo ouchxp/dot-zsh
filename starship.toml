@@ -30,9 +30,16 @@ style = 'bold green'
 format = '[$path]($style)[$read_only]($read_only_style)'
 fish_style_pwd_dir_length = 1
 
+# Disabled: it delays every prompt by about 0.3s in Node projects.
+# script/xenv.zsh looks up the version in the background and sets the two variables below.
 [nodejs]
-symbol = "[⬢](bold green) "
-format = '[$symbol($version )]($style)'
+disabled = true
+
+[env_var.NODE_PROMPT_OK]
+format = '[⬢ $env_value ](bold green)'
+
+[env_var.NODE_PROMPT_BAD]
+format = '[⬢ $env_value ](bold red)'
 
 [python]
 format = '[${symbol}${pyenv_prefix}(${version} )(\($virtualenv\) )]($style)'
