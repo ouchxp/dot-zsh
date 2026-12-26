@@ -2,7 +2,9 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 eval "$(starship init zsh)"
 source ~/.zinit/bin/zinit.zsh
 
-setopt complete_aliases
+# Disabled: it stops Tab from completing aliases as the command behind them,
+# e.g. `gco mast` + Tab finds no branches. Only needed for custom completions on aliases.
+# setopt complete_aliases
 setopt nohashcmds
 # silent ZLE beeps (Tab with no/ambiguous completion) but keep real terminal bells from apps
 unsetopt beep
@@ -11,7 +13,7 @@ unsetopt beep
 zinit is-snippet for OMZ::lib/theme-and-appearance.zsh
 zinit is-snippet for OMZ::lib/git.zsh
 zinit is-snippet for OMZ::lib/key-bindings.zsh
-zinit wait lucid is-snippet for OMZ::lib/directories.zsh
+zinit is-snippet for OMZ::lib/directories.zsh # no wait, so alias.zsh can override ll and la
 zinit wait lucid is-snippet for OMZ::lib/history.zsh
 zinit wait lucid is-snippet for OMZ::plugins/git/git.plugin.zsh
 zinit wait lucid is-snippet for OMZ::plugins/extract/extract.plugin.zsh

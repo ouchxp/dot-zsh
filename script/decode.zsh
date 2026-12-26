@@ -13,5 +13,5 @@ en64() {
     else
         data=$(cat)
     fi
-    echo $data | base64
+    printf %s "$data" | base64
 }
